@@ -1,16 +1,16 @@
 {
-  "slug": "meu-jogo",
-  "title": "Nome do meu jogo",
-  "author": "Seu nome",
-  "authorClass": "Sua turma",
-  "discipline": "Matemática",
-  "grades": ["6º", "7º"],
-  "tags": ["palavra-chave", "outra-palavra"],
-  "description": "Uma frase curta que explica o que o jogo ensina.",
-  "instructions": "Como jogar, em uma ou duas frases.",
-  "duration": 5,
+  "slug": "doces-e-magias",
+  "title": "Doces e Magias",
+  "author": "Alice",
+  "authorClass": "9C",
+  "discipline": "Ciências",
+  "grades": ["6º ano", "7º ano"],
+  "tags": ["ciências", "culinária", "rpg", "misturas", "estados físicos", "transformações"],
+  "description": "Um RPG de culinária encantada onde você ajuda fadas da vila preparando doces mágicos com conhecimentos de Ciências.",
+  "instructions": "Leia o pedido de cada fada e escolha a resposta científica certa para preparar a receita e subir de nível. Acerte pelo menos 5 dos 6 pedidos e não perca suas 3 vidas!",
+  "duration": "3 min",
   "version": "1.0.0",
   "entry": "index.html",
   "cover": "cover.svg",
-  "createdAt": "2026-11-02"
+  "createdAt": "2026-12-01"
 }

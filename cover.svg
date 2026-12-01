@@ -1,38 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Capa de modelo de jogo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1120" />
-      <stop offset="1" stop-color="#1e3a8a" />
+    <linearGradient id="fundoPastel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe5ec" />
+      <stop offset="50%" stop-color="#fff0f6" />
+      <stop offset="100%" stop-color="#e2ece9" />
     </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.07" />
-    </pattern>
+    <linearGradient id="coberturaBolo" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff8fab" />
+      <stop offset="100%" stop-color="#fb6f92" />
+    </linearGradient>
   </defs>
 
-  <rect width="800" height="450" fill="url(#bg)" />
-  <rect width="800" height="450" fill="url(#grid)" />
-  <circle cx="690" cy="60" r="150" fill="#3b82f6" opacity="0.2" />
+  
+  <rect width="800" height="450" rx="24" fill="url(#fundoPastel)" />
 
-  <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
-    <text x="56" y="72" fill="#93c5fd" font-size="15" font-weight="800" letter-spacing="4">JOGOS VR</text>
+  
+  <circle cx="110" cy="95" r="55" fill="#ffc2d1" opacity="0.45" />
+  <circle cx="700" cy="360" r="75" fill="#ffc2d1" opacity="0.45" />
+  <circle cx="680" cy="90" r="35" fill="#cdeac0" opacity="0.55" />
+  <circle cx="130" cy="370" r="40" fill="#fde4cf" opacity="0.6" />
 
-    <g transform="translate(520 130)">
-      <circle cx="90" cy="90" r="86" fill="none" stroke="#334155" stroke-width="14" />
-      <circle cx="90" cy="90" r="56" fill="none" stroke="#f59e0b" stroke-width="14" />
-      <circle cx="90" cy="90" r="26" fill="#3b82f6" />
-      <circle cx="90" cy="90" r="8" fill="#ffffff" />
-    </g>
+  
+  <polygon points="180,70 186,86 202,86 189,96 194,112 180,102 166,112 171,96 158,86 174,86" fill="#ffb703" opacity="0.8" />
+  <polygon points="620,130 624,141 636,141 626,148 630,159 620,152 610,159 614,148 604,141 616,141" fill="#ffb703" opacity="0.8" />
+  <circle cx="240" cy="140" r="5" fill="#fb6f92" />
+  <circle cx="560" cy="85" r="6" fill="#fb6f92" />
 
-    <text x="56" y="280" fill="#ffffff" font-size="54" font-weight="900" letter-spacing="-1.5">Seu jogo aqui</text>
-    <text x="58" y="320" fill="#bfdbfe" font-size="19" font-weight="600">Copie esta pasta, troque o conteúdo e entregue.</text>
+  
+  <rect x="95" y="55" width="610" height="340" rx="28" fill="#ffffff" stroke="#f7cad0" stroke-width="5" />
 
-    <g transform="translate(58 352)">
-      <rect width="128" height="34" rx="17" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.2" />
-      <text x="64" y="22" fill="#e2e8f0" font-size="12" font-weight="700" text-anchor="middle">pasta-modelo</text>
-    </g>
-    <g transform="translate(198 352)">
-      <rect width="150" height="34" rx="17" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.2" />
-      <text x="75" y="22" fill="#e2e8f0" font-size="12" font-weight="700" text-anchor="middle">HTML + CSS + JS</text>
-    </g>
-  </g>
+  
+  
+  <polygon points="355,215 445,215 432,265 368,265" fill="#f4a261" />
+  <line x1="378" y1="215" x2="383" y2="265" stroke="#e76f51" stroke-width="3" />
+  <line x1="400" y1="215" x2="400" y2="265" stroke="#e76f51" stroke-width="3" />
+  <line x1="422" y1="215" x2="417" y2="265" stroke="#e76f51" stroke-width="3" />
+
+  
+  <ellipse cx="400" cy="205" rx="54" ry="22" fill="url(#coberturaBolo)" />
+  <ellipse cx="400" cy="186" rx="40" ry="18" fill="#ffb3c6" />
+  <ellipse cx="400" cy="170" rx="24" ry="13" fill="#ffc2d1" />
+
+  
+  <circle cx="400" cy="153" r="10" fill="#e63946" />
+  <path d="M 400 143 Q 410 130 418 134" fill="none" stroke="#52b788" stroke-width="3" stroke-linecap="round" />
+
+  
+  <text x="400" y="312" font-family="Verdana, sans-serif" font-size="38" font-weight="bold" fill="#fb6f92" text-anchor="middle">
+    Doces e Magias
+  </text>
+  <text x="400" y="346" font-family="Verdana, sans-serif" font-size="18" fill="#8a5a75" text-anchor="middle">
+    Confeitaria das Fadas • Ciências
+  </text>
+  <text x="400" y="374" font-family="Verdana, sans-serif" font-size="14" fill="#a87993" text-anchor="middle">
+    Por Alice (9C)
+  </text>
 </svg>
